@@ -1,0 +1,436 @@
+================================================================================
+PLAYER ACTION TIMELINE
+================================================================================
+
+Total Events: 7522
+  • Casts: 271
+  • Damage Events: 1133
+  • Healing Events: 4004
+  • Buff Events: 1922
+
+--------------------------------------------------------------------------------
+
+202:53.679 | CAST | Smite
+202:53.680 | CAST | Shadow Word: Pain
+202:54.818 | CAST | Penance
+202:56.462 | CAST | Spell #10060
+202:56.464 | CAST | Spell #10060
+202:56.928 | CAST | Power Word: Shield
+202:57.718 | CAST | Spell #139
+202:58.461 | CAST | Spell #139
+202:59.212 | CAST | Spell #139
+202:59.954 | CAST | Spell #139
+203:00.718 | CAST | Spell #139
+203:01.488 | CAST | Spell #139
+203:02.286 | BEGINCAST | Spell #2061
+203:03.024 | CAST | Spell #2061
+203:03.119 | CAST | Power Word: Shield
+203:03.791 | BEGINCAST | Spell #194509
+203:04.505 | CAST | Spell #194509
+203:05.476 | BEGINCAST | Spell #194509
+203:06.146 | CAST | Spell #194509
+203:06.146 | CAST | Spell #466681
+203:06.260 | CAST | Spell #472433
+203:07.035 | CAST | Spell #34433
+203:07.822 | BEGINCAST | Spell #8092
+203:08.571 | CAST | Spell #8092
+203:08.829 | CAST | Spell #428933
+203:09.871 | CAST | Spell #428930
+203:10.186 | CAST | Spell #400169
+203:11.555 | CAST | Spell #400169
+203:12.827 | BEGINCAST | Smite
+203:13.640 | CAST | Smite
+203:13.902 | CAST | Spell #400169
+203:15.035 | CAST | Spell #121536
+203:16.351 | CAST | Spell #400169
+203:17.736 | CAST | Power Word: Shield
+203:18.595 | BEGINCAST | Smite
+203:19.418 | CAST | Smite
+203:19.419 | BEGINCAST | Smite
+203:20.124 | CAST | Smite
+203:20.124 | BEGINCAST | Smite
+203:20.909 | CAST | Smite
+203:21.406 | CAST | Spell #400169
+203:22.611 | BEGINCAST | Spell #8092
+203:23.527 | CAST | Spell #8092
+203:23.575 | BEGINCAST | Spell #194509
+203:23.576 | CAST | Spell #194509
+203:24.432 | BEGINCAST | Smite
+203:25.225 | CAST | Smite
+203:25.264 | CAST | Power Word: Shield
+203:26.503 | CAST | Spell #400169
+203:27.873 | BEGINCAST | Smite
+203:28.614 | CAST | Smite
+203:28.647 | BEGINCAST | Smite
+203:29.375 | CAST | Smite
+203:29.375 | BEGINCAST | Smite
+203:30.179 | CAST | Smite
+203:30.240 | CAST | Power Word: Shield
+203:31.117 | CAST | Spell #139
+203:31.974 | CAST | Penance
+203:33.319 | BEGINCAST | Smite
+203:34.025 | BEGINCAST | Smite
+203:34.773 | CAST | Smite
+203:34.774 | BEGINCAST | Smite
+203:35.371 | CAST | Power Word: Shield
+203:36.352 | BEGINCAST | Smite
+203:37.111 | CAST | Smite
+203:37.957 | CAST | Penance
+203:40.622 | BEGINCAST | Smite
+203:41.643 | CAST | Smite
+203:41.643 | BEGINCAST | Smite
+203:42.698 | CAST | Smite
+203:43.307 | CAST | Spell #139
+203:44.490 | CAST | Spell #139
+203:45.647 | CAST | Power Word: Shield
+203:46.876 | CAST | Spell #139
+203:47.999 | BEGINCAST | Spell #2061
+203:49.044 | CAST | Spell #2061
+203:49.046 | CAST | Penance
+203:50.897 | BEGINCAST | Spell #2061
+203:51.982 | CAST | Spell #2061
+203:51.982 | CAST | Power Word: Shield
+203:53.140 | BEGINCAST | Smite
+203:54.153 | BEGINCAST | Smite
+203:55.144 | CAST | Smite
+203:55.145 | BEGINCAST | Smite
+203:56.173 | CAST | Smite
+203:56.174 | CAST | Spell #428934
+203:56.419 | BEGINCAST | Spell #194509
+203:56.420 | CAST | Spell #194509
+203:57.582 | CAST | Penance
+203:59.312 | BEGINCAST | Smite
+204:00.399 | CAST | Smite
+204:00.400 | BEGINCAST | Smite
+204:01.455 | CAST | Smite
+204:01.455 | CAST | Power Word: Shield
+204:02.631 | BEGINCAST | Smite
+204:03.661 | CAST | Smite
+204:03.661 | BEGINCAST | Smite
+204:04.677 | CAST | Smite
+204:04.678 | CAST | Penance
+204:06.401 | BEGINCAST | Smite
+204:07.415 | CAST | Smite
+204:07.622 | CAST | Power Word: Shield
+204:08.767 | CAST | Spell #139
+204:09.893 | CAST | Spell #139
+204:11.012 | CAST | Spell #139
+204:12.123 | CAST | Spell #139
+204:13.278 | BEGINCAST | Spell #2061
+204:14.292 | CAST | Spell #2061
+204:14.292 | CAST | Power Word: Shield
+204:15.500 | CAST | Spell #139
+204:16.612 | CAST | Shadow Word: Pain
+204:17.771 | BEGINCAST | Spell #194509
+204:18.821 | CAST | Spell #194509
+204:18.934 | BEGINCAST | Spell #8092
+204:20.339 | BEGINCAST | Spell #8092
+204:21.540 | CAST | Spell #8092
+204:21.540 | BEGINCAST | Spell #421453
+204:22.746 | CAST | Spell #421453
+204:28.033 | CAST | Penance
+204:30.099 | CAST | Power Word: Shield
+204:31.273 | CAST | Spell #139
+204:32.451 | BEGINCAST | Spell #2061
+204:32.451 | CAST | Spell #2061
+204:33.421 | CAST | Spell #139
+204:34.575 | CAST | Spell #139
+204:35.732 | BEGINCAST | Spell #2061
+204:35.732 | CAST | Spell #2061
+204:36.806 | CAST | Power Word: Shield
+204:37.962 | CAST | Spell #139
+204:38.945 | CAST | Spell #19236
+204:38.946 | CAST | Spell #586
+204:39.086 | CAST | Spell #139
+204:40.253 | BEGINCAST | Spell #2061
+204:41.246 | CAST | Spell #2061
+204:41.246 | CAST | Spell #139
+204:42.462 | BEGINCAST | Spell #194509
+204:43.549 | CAST | Spell #194509
+204:43.641 | CAST | Shadow Word: Pain
+204:44.812 | BEGINCAST | Spell #194509
+204:45.914 | CAST | Spell #194509
+204:46.106 | CAST | Spell #466681
+204:46.106 | CAST | Spell #472433
+204:47.251 | CAST | Spell #34433
+204:48.383 | BEGINCAST | Spell #8092
+204:49.545 | CAST | Spell #8092
+204:49.787 | CAST | Spell #440725
+204:50.000 | CAST | Spell #400169
+204:51.681 | BEGINCAST | Smite
+204:52.752 | CAST | Smite
+204:52.753 | CAST | Spell #400169
+204:54.224 | CAST | Spell #400169
+204:55.594 | CAST | Spell #400169
+204:57.296 | BEGINCAST | Smite
+204:58.350 | CAST | Smite
+204:58.411 | CAST | Spell #10060
+204:58.459 | CAST | Spell #10060
+204:58.630 | BEGINCAST | Smite
+204:59.511 | CAST | Smite
+204:59.511 | BEGINCAST | Smite
+205:00.434 | CAST | Smite
+205:00.434 | BEGINCAST | Smite
+205:01.319 | CAST | Smite
+205:01.566 | BEGINCAST | Spell #194509
+205:01.567 | CAST | Spell #194509
+205:02.597 | CAST | Spell #400169
+205:04.095 | CAST | Power Word: Shield
+205:05.075 | BEGINCAST | Smite
+205:05.931 | CAST | Smite
+205:05.932 | BEGINCAST | Smite
+205:06.781 | CAST | Smite
+205:06.781 | BEGINCAST | Spell #8092
+205:07.816 | CAST | Spell #8092
+205:08.069 | BEGINCAST | Smite
+205:08.926 | CAST | Smite
+205:08.933 | CAST | Penance
+205:10.664 | CAST | Spell #527
+205:11.596 | CAST | Power Word: Shield
+205:12.623 | BEGINCAST | Spell #2061
+205:12.623 | CAST | Spell #2061
+205:12.878 | CAST | Spell #388013
+205:13.309 | CAST | Spell #20473
+205:13.553 | CAST | Spell #139
+205:14.633 | BEGINCAST | Smite
+205:15.243 | CAST | Penance
+205:16.806 | BEGINCAST | Smite
+205:17.840 | CAST | Smite
+205:17.841 | BEGINCAST | Spell #2061
+205:18.927 | CAST | Spell #2061
+205:18.927 | CAST | Power Word: Shield
+205:20.143 | CAST | Spell #586
+205:20.341 | BEGINCAST | Spell #194509
+205:21.405 | CAST | Spell #194509
+205:22.074 | CAST | Penance
+205:23.444 | BEGINCAST | Spell #2061
+205:23.445 | CAST | Spell #2061
+205:24.491 | CAST | Spell #121536
+205:25.663 | CAST | Spell #139
+205:26.837 | CAST | Power Word: Shield
+205:28.027 | BEGINCAST | Smite
+205:29.044 | CAST | Smite
+205:29.704 | CAST | Penance
+205:31.287 | CAST | Spell #527
+205:32.474 | BEGINCAST | Smite
+205:33.521 | CAST | Smite
+205:33.521 | BEGINCAST | Spell #2061
+205:34.559 | CAST | Spell #2061
+205:35.910 | CAST | Power Word: Shield
+205:37.586 | BEGINCAST | Spell #194509
+205:38.628 | CAST | Spell #194509
+205:38.751 | CAST | Penance
+205:40.362 | BEGINCAST | Smite
+205:41.427 | CAST | Smite
+205:41.428 | BEGINCAST | Smite
+205:42.475 | CAST | Smite
+205:42.476 | BEGINCAST | Smite
+205:43.488 | CAST | Smite
+205:43.488 | BEGINCAST | Smite
+205:44.502 | CAST | Smite
+205:44.502 | BEGINCAST | Smite
+205:45.526 | CAST | Smite
+205:45.588 | CAST | Penance
+205:47.421 | CAST | Power Word: Shield
+205:48.513 | BEGINCAST | Smite
+205:49.506 | CAST | Smite
+205:49.506 | CAST | Shadow Word: Pain
+205:50.575 | BEGINCAST | Smite
+205:51.557 | CAST | Smite
+205:51.557 | BEGINCAST | Smite
+205:52.559 | CAST | Smite
+205:52.559 | BEGINCAST | Smite
+205:53.569 | CAST | Smite
+205:53.677 | BEGINCAST | Spell #2061
+205:53.677 | CAST | Spell #2061
+205:54.672 | BEGINCAST | Smite
+205:55.667 | CAST | Smite
+205:55.668 | CAST | Penance
+205:57.362 | BEGINCAST | Smite
+205:58.372 | CAST | Smite
+205:58.372 | CAST | Power Word: Shield
+205:59.474 | BEGINCAST | Spell #2061
+205:59.474 | CAST | Spell #2061
+206:00.465 | CAST | Spell #139
+206:01.544 | CAST | Spell #139
+206:02.638 | CAST | Spell #139
+206:03.764 | BEGINCAST | Spell #194509
+206:04.840 | CAST | Spell #194509
+206:04.930 | BEGINCAST | Spell #8092
+206:06.059 | CAST | Spell #8092
+206:06.060 | BEGINCAST | Smite
+206:07.097 | CAST | Smite
+206:07.098 | CAST | Spell #586
+206:07.460 | CAST | Power Word: Shield
+206:08.926 | BEGINCAST | Spell #2061
+206:08.927 | CAST | Spell #2061
+206:09.921 | CAST | Penance
+206:11.584 | CAST | Spell #33206
+206:12.065 | CAST | Spell #139
+206:13.237 | CAST | Power Word: Shield
+206:14.404 | BEGINCAST | Smite
+206:15.442 | CAST | Smite
+206:15.442 | BEGINCAST | Smite
+206:16.434 | CAST | Smite
+206:16.685 | CAST | Spell #139
+206:17.841 | CAST | Penance
+206:19.598 | BEGINCAST | Smite
+206:20.766 | CAST | Smite
+206:20.767 | BEGINCAST | Smite
+206:21.849 | CAST | Smite
+206:21.897 | CAST | Power Word: Shield
+206:23.066 | CAST | Spell #139
+206:24.195 | CAST | Spell #139
+206:25.257 | CAST | Spell #19236
+206:25.325 | CAST | Spell #139
+206:26.450 | CAST | Spell #139
+206:27.652 | CAST | Spell #139
+206:28.818 | CAST | Spell #139
+206:29.996 | BEGINCAST | Spell #2061
+206:31.081 | CAST | Spell #2061
+206:31.082 | CAST | Power Word: Shield
+206:32.257 | BEGINCAST | Spell #194509
+206:33.331 | CAST | Spell #194509
+206:33.372 | CAST | Shadow Word: Pain
+206:34.526 | BEGINCAST | Spell #194509
+206:35.570 | CAST | Spell #194509
+206:35.625 | CAST | Spell #466681
+206:35.663 | CAST | Spell #472433
+206:36.852 | CAST | Spell #34433
+206:38.128 | BEGINCAST | Spell #8092
+206:39.329 | CAST | Spell #8092
+206:40.436 | CAST | Spell #428933
+206:41.210 | CAST | Shadow Word: Pain
+206:42.145 | CAST | Spell #428930
+206:42.701 | BEGINCAST | Smite
+206:43.758 | CAST | Smite
+206:43.758 | BEGINCAST | Smite
+206:44.854 | CAST | Smite
+206:44.854 | BEGINCAST | Smite
+206:45.895 | CAST | Smite
+206:48.537 | CAST | Spell #400169
+206:50.251 | CAST | Spell #400169
+206:51.880 | BEGINCAST | Spell #194509
+206:51.881 | CAST | Spell #194509
+206:53.029 | CAST | Spell #400169
+206:54.668 | CAST | Power Word: Shield
+206:55.957 | BEGINCAST | Smite
+206:56.967 | CAST | Smite
+206:57.095 | CAST | Spell #139
+206:58.199 | BEGINCAST | Smite
+206:59.241 | CAST | Smite
+206:59.242 | BEGINCAST | Spell #8092
+207:01.974 | CAST | Penance
+207:03.482 | BEGINCAST | Spell #194509
+207:04.589 | CAST | Spell #194509
+207:04.590 | CAST | Spell #10060
+207:04.595 | CAST | Spell #10060
+207:05.126 | CAST | Spell #121536
+207:06.669 | BEGINCAST | Smite
+207:07.061 | CAST | Spell #116670
+207:07.332 | CAST | Spell #20473
+207:07.627 | CAST | Smite
+207:07.628 | BEGINCAST | Smite
+207:08.507 | CAST | Smite
+207:08.508 | CAST | Power Word: Shield
+207:09.463 | CAST | Penance
+207:11.487 | BEGINCAST | Spell #8092
+207:12.388 | CAST | Spell #8092
+207:13.552 | CAST | Spell #32379
+207:14.519 | CAST | Spell #32379
+207:15.462 | CAST | Penance
+207:16.801 | BEGINCAST | Smite
+207:17.637 | CAST | Smite
+207:17.638 | CAST | Power Word: Shield
+207:18.588 | CAST | Spell #139
+207:19.485 | BEGINCAST | Spell #2061
+207:19.486 | CAST | Spell #2061
+207:20.291 | CAST | Spell #139
+207:21.395 | CAST | Spell #139
+207:22.535 | CAST | Spell #139
+207:23.626 | CAST | Spell #139
+207:23.655 | CAST | Spell #375576
+207:24.744 | BEGINCAST | Spell #2061
+207:25.885 | CAST | Spell #2061
+207:25.885 | CAST | Spell #428934
+207:26.395 | BEGINCAST | Spell #194509
+207:26.396 | CAST | Spell #194509
+207:27.499 | CAST | Penance
+207:29.067 | CAST | Spell #32379
+207:30.219 | CAST | Spell #32379
+207:31.329 | BEGINCAST | Spell #8092
+207:32.492 | CAST | Spell #8092
+207:32.492 | BEGINCAST | Smite
+207:33.472 | CAST | Smite
+207:33.472 | BEGINCAST | Smite
+207:34.459 | CAST | Smite
+207:34.460 | CAST | Penance
+207:36.162 | CAST | Spell #586
+207:37.092 | CAST | Spell #527
+207:38.223 | CAST | Power Word: Shield
+207:38.654 | CAST | Spell #61295
+207:39.350 | BEGINCAST | Spell #194509
+207:40.429 | CAST | Spell #194509
+207:40.460 | BEGINCAST | Spell #2061
+207:40.460 | CAST | Spell #2061
+207:41.341 | CAST | Spell #4987
+207:41.549 | CAST | Penance
+207:42.096 | CAST | Spell #1064
+207:42.441 | CAST | Spell #20473
+207:43.291 | CAST | Spell #32379
+207:44.441 | CAST | Spell #32379
+207:45.556 | CAST | Spell #527
+207:46.888 | CAST | Power Word: Shield
+207:48.240 | CAST | Penance
+207:49.992 | BEGINCAST | Smite
+207:50.995 | CAST | Smite
+207:51.109 | BEGINCAST | Spell #2061
+207:52.147 | CAST | Spell #2061
+207:52.368 | CAST | Power Word: Shield
+207:54.783 | CAST | Penance
+207:56.222 | CAST | Spell #527
+207:57.324 | BEGINCAST | Spell #2061
+207:58.462 | CAST | Spell #2061
+207:58.462 | BEGINCAST | Spell #194509
+
+================================================================================
+ROTATION SUMMARY
+================================================================================
+
+Fight Duration: 5.08 minutes
+Total Casts: 271
+Casts Per Minute (CPM): 53.3
+
+Spell Usage:
+----------------------------------------
+  Smite                           58x ( 21.4%)
+  Spell #139                      40x ( 14.8%)
+  Power Word: Shield              30x ( 11.1%)
+  Penance                         24x (  8.9%)
+  Spell #2061                     20x (  7.4%)
+  Spell #194509                   17x (  6.3%)
+  Spell #400169                   14x (  5.2%)
+  Spell #8092                      9x (  3.3%)
+  Shadow Word: Pain                6x (  2.2%)
+  Spell #10060                     6x (  2.2%)
+  Spell #32379                     6x (  2.2%)
+  Spell #527                       5x (  1.8%)
+  Spell #586                       4x (  1.5%)
+  Spell #466681                    3x (  1.1%)
+  Spell #472433                    3x (  1.1%)
+  Spell #34433                     3x (  1.1%)
+  Spell #121536                    3x (  1.1%)
+  Spell #20473                     3x (  1.1%)
+  Spell #428933                    2x (  0.7%)
+  Spell #428930                    2x (  0.7%)
+  Spell #428934                    2x (  0.7%)
+  Spell #19236                     2x (  0.7%)
+  Spell #421453                    1x (  0.4%)
+  Spell #440725                    1x (  0.4%)
+  Spell #388013                    1x (  0.4%)
+  Spell #33206                     1x (  0.4%)
+  Spell #116670                    1x (  0.4%)
+  Spell #375576                    1x (  0.4%)
+  Spell #61295                     1x (  0.4%)
+  Spell #4987                      1x (  0.4%)
+  Spell #1064                      1x (  0.4%)
